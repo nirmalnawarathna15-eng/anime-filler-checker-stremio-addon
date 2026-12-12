@@ -1,0 +1,11 @@
+{
+  "name": "anime-filler-checker-stremio-addon",
+  "version": "1.0.0",
+  "private": true,
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@vercel/og": "0.6.8"
+  }
+}
